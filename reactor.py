@@ -1,5 +1,5 @@
-def output(core_temp, efficiency=0.42):
-    """Power in made-up gigajoules."""
+def output(core_temp, efficiency=0.97):
+    """Power in made-up gigajoules. New element, better efficiency."""
     return round(core_temp * efficiency / 100, 2)
 
 
